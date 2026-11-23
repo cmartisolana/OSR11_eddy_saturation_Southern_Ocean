@@ -67,6 +67,9 @@ im = ax.pcolormesh(F34["slon"], F34["slat"], np.ma.masked_invalid(F34["slope_map
 base(ax)
 for x_, y_, t_ in ((-71.5, -64.2, "Drake Passage"), (-46.5, -61.0, "Scotia Sea")):
     ax.text(x_, y_, t_, fontsize=S.FS_ANN, ha="center", style="italic", color="#333333", zorder=9)
+import matplotlib.patheffects as _pe   # 23 Nov 2026: North Scotia Ridge labelled (crest at about 53-54 S, 56-42 W)
+ax.text(-44.0, -52.9, "NSR", fontsize=S.FS_ANN, ha="center", va="center", color="#333333", zorder=9,
+        path_effects=[_pe.withStroke(linewidth=1.6, foreground="white")])
 S.letter(fig, 2, H - 5, "a", "EKE trend, 2001–2025")
 S.cbar(fig, im, 11 + 0.1 * MW, YT - 11.5, 0.8 * MW, "EKE trend (cm$^2$ s$^{-2}$ per decade)", extend="both", ticks=S.EKE_TREND_TICKS)
 # b ---------------------------------------------------------------- composite across the pathway: annual KE and ADT profiles (5 Nov 2026)

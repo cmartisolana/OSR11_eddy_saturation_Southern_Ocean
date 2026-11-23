@@ -1,5 +1,6 @@
-"""Occurrence of the monthly half-power points for SI Fig. S6a,b with the RELATIVE threshold (20 % of each longitude's
-climatological maximum mean KE, the detection used throughout the paper; 10 Nov 2026).
+"""Occurrence of the monthly half-power points with the RELATIVE threshold (20 % of each longitude's climatological maximum
+mean KE, the detection used throughout the paper; 10 Nov 2026). Occurrence maps of the 10 Nov 2026 Supplement; not shown in
+the current Supplement.
 
 Input : <outputs>/x7/x7_points_all.npy (month index 0-299 from Jan 2001, lon, lat of every monthly half-power point in the ACC
         band; producer scripts/02_circumpolar/02p_pathway_products.py).
@@ -20,7 +21,7 @@ Output: <dir>/s6_occurrence_relthr.npz (drake_* and circ_*: lon_edges, lat_edges
 Usage : python figures/s6_occurrence_relthr.py [outputs dir] [output dir]  (defaults: $OSR11_OUTPUTS, this folder)
 
 Origin  : figures/s6_occurrence_relthr.py of the 10 Nov 2026 Supplement; moved here on 17 Nov 2026 with the paths routed through osr11.paths (no change of method).
-Outputs : outputs/s6/s6_occurrence_relthr.npz, s6_occurrence_relthr.json (distributed; read by figures/figS6_occurrence_adt.py)
+Outputs : outputs/s6/s6_occurrence_relthr.npz, s6_occurrence_relthr.json (distributed; not read by a figure of the current Supplement)
 Needs   : outputs/x7/x7_points_all.npy (written by 02p, not distributed)
 """
 import sys as _sys; from pathlib import Path as _Path  # noqa: E401,E702

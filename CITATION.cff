@@ -3,9 +3,9 @@ message: "If you use this code, please cite the article and the archived reposit
 type: software
 title: "Observational constraints on eddy saturation in the Antarctic Circumpolar Current: analysis code"
 version: "2.0.0"
-date-released: "2026-11-17"
+date-released: "2026-11-23"
 license: MIT
-doi: 10.5281/zenodo.21485764
+doi: 10.5281/zenodo.21485763
 repository-code: "https://github.com/cmartisolana/OSR11_Kinetic_Energy_Southern_Ocean"
 # TODO (author): add ORCIDs.
 authors:

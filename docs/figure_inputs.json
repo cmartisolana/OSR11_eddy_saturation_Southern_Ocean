@@ -62,12 +62,7 @@
   "drake/dk5/dk5_stream_edges.csv",
   "drake/dk5/dk5_trends.csv"
  ],
- "figS2_timing.py": [
-  "a5/a5_series_allsat.csv",
-  "a5/a5_series_twosat.csv",
-  "drake/dk12/dk12_band_annual_allsat.csv"
- ],
- "figS3_products.py": [
+ "figS2_products.py": [
   "a1/a1_maps_bc.nc",
   "a5/a5_series_allsat.csv",
   "a5/a5_series_twosat.csv",
@@ -75,40 +70,31 @@
   "base/clim_allsat.nc",
   "base/sea_ice_mask.nc",
   "drake/dk12/dk12_band_series_allsat.npz",
-  "drake/dk12/dk12_band_trends_allsat.csv",
-  "p4/p4_09_relthr_trends.csv",
-  "p4/p4_bins_trends.csv",
   "p4/p4_eke_trend_map.nc",
-  "p4/p4_lagcorr.csv",
-  "p4/p4_lagcorr_summary.csv",
   "p4/p4_summary.csv",
+  "retest/retest_summary.csv"
+ ],
+ "figS3_previous_studies.py": [
+  "m1/m1_previous_studies.csv"
+ ],
+ "figS4_threshold_sensitivity.py": [
   "retest/retest_summary.csv",
   "x7/x7_trends.csv"
  ],
- "figS4_previous_studies.py": [
-  "m1/m1_previous_studies.csv",
-  "x11/x11_lag_corr.csv"
- ],
- "figS5_pathway_robustness.py": [
-  "a2/a2_retention_trends.csv",
-  "retest/retest_summary.csv",
-  "x1/x1_bathy_split.csv",
-  "x7/x7_trends.csv"
- ],
- "figS6_occurrence_adt.py": [
-  "base/bathymetry_so.nc",
-  "base/sea_ice_mask.nc",
-  "s6/s6_occurrence_relthr.json",
-  "s6/s6_occurrence_relthr.npz",
+ "figS5_pathway_height.py": [
   "x1/x1_band_adt.npy",
   "x7/x7_implied_shift.csv",
   "x7/x7_tracks.npz",
   "x7/x7_trends.csv"
  ],
- "figS7_position_longitude.py": [
+ "figS6_position_longitude.py": [
   "base/bathymetry_so.nc",
   "base/clim_allsat.nc",
   "drake/dk12/dk12_band_series_allsat.npz",
   "x6/x6_relthr_bins.csv"
+ ],
+ "figS7_lag_products.py": [
+  "p4/p4_lagcorr.csv",
+  "p4/p4_lagcorr_summary.csv"
  ]
 }

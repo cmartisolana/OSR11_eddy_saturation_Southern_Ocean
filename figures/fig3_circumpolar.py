@@ -103,7 +103,7 @@ for v, lab, col in (("ACC_EKE", "EKE", C["eke"]), ("ACC_KE", "KE", C["ke"])):
     y = A5[v].values; r = RT.loc[f"allsat|{v}|2001-2025"]
     ax.plot(tA, y, color=col, lw=S.LW["raw"], alpha=0.45, zorder=2)
     ax.plot(tA, S.runfull(y), color=col, lw=S.LW["smooth"] + 0.1, zorder=3)
-    S.trend_line(ax, 2001, 2026, tA.mean(), y.mean(), r.slope, r.ci_lo, r.ci_hi, r.p_new, col)
+    S.trend_line(ax, 2001, 2026, tA.mean(), y.mean(), r.slope, r.ci_lo, r.ci_hi, r.p_new, col, alpha=0.30 if lab == "KE" else 0.20)   # 23 Nov 2026: KE interval visible
     _m = 10 * r.slope / (r.pct_per_decade / 100)
     ax.text(2026.6, LABC[lab], S.um(f"{lab}\n{r.pct_per_decade:+.1f} % per decade\n({1000 * r.ci_lo / _m:+.1f} to {1000 * r.ci_hi / _m:+.1f}), {S.fp(r.p_new)}"),
             color=col, fontsize=S.FS_ANN, ha="left", va="center", linespacing=1.1)

@@ -1,6 +1,6 @@
 path,bytes,sha256,producer,needs_raw_data,read_by_figures
-a1/a1_maps_bc.nc,1865512,79d0a2e412b172686756b8f6d762eef6c68f99e2125c06320b9ca8dd77b6a564,02g_eke_maps_bc,yes (cache),"Fig. 3, Fig. S3"
-a2/a2_retention_trends.csv,291,4626fec60323e7babed0856dc0ec9c52c5124cc0f8ea8a596fc667f12b16c5eb,05j_retention_trends,no,Fig. S5
+a1/a1_maps_bc.nc,1865512,79d0a2e412b172686756b8f6d762eef6c68f99e2125c06320b9ca8dd77b6a564,02g_eke_maps_bc,yes (cache),"Fig. 3, Fig. S2"
+a2/a2_retention_trends.csv,291,4626fec60323e7babed0856dc0ec9c52c5124cc0f8ea8a596fc667f12b16c5eb,05j_retention_trends,no,
 a2/a2_summary.csv,54549,87c04b5d3f5bd855c5d027141b9518a24b738fbd4d3c2b14b12079473719a6d9,02b_halfpower_sets,yes (cache),
 a2/a2f_lon_trends.csv,6990,97539429acdaebd2e93ace6b32ed319f22fc1d96de5ade444df36b019d552635,02b_halfpower_sets,yes (cache),
 a2/a2h_twosat_vs_allsat.csv,1613,1d724bc0fc3a73344714ab282804448d1a88259d1aa8eddb9cee3ebd90d52d27,02e_halfpower_twosat,yes,
@@ -8,8 +8,8 @@ a2/detection_frequency_lon.csv,67170,cc207f853db57e70550fc93c75740ea893acc695602
 a2/tracks_baseline.npz,19211788,4b91e58060c50eadfacb2ee4d9ea48a20b94ee4b1dce7b93b76f38e2ebac227b,02c_halfpower_tracks,yes (cache),
 a5/a5_blockKE_allsat.csv,8605,15d033a9cf45c7ba5c93510f511a694fa4972965e00f24f937a8ee2a4afe6c8f,02a_energy,yes,
 a5/a5_blockKE_twosat.csv,8599,c006c9c16acc3832a1f681c0c634e92c5086a27dd290216dc4e2a38cce645191,02a_energy,yes,
-a5/a5_series_allsat.csv,513450,69ec46694101416db2c9a136d1d92856aae711c1f54f767c34165b6085dc2e35,02a_energy,yes,"Fig. 3, Fig. S2, Fig. S3"
-a5/a5_series_twosat.csv,514068,c4049f8f520c794e9ad8336e68a32bca57a313c1ee2ad5d0dc8ecfaafc1dbd1a,02a_energy,yes,"Fig. S2, Fig. S3"
+a5/a5_series_allsat.csv,513450,69ec46694101416db2c9a136d1d92856aae711c1f54f767c34165b6085dc2e35,02a_energy,yes,"Fig. 3, Fig. S2"
+a5/a5_series_twosat.csv,514068,c4049f8f520c794e9ad8336e68a32bca57a313c1ee2ad5d0dc8ecfaafc1dbd1a,02a_energy,yes,Fig. S2
 a5/a5_trends_allsat.csv,26188,62323828d09b52ef083595caf175496a8f34bb78e4d86273b941fa8f5f8295da,02a_energy,yes,
 a5/a5_trends_twosat.csv,26201,87724acf6ac15c919cd9b43e15747a7f92876b8db474b9d923c4c0ac6094fd45,02a_energy,yes,
 a6/a6b_drake_box_series.csv,24442,2b11fa36df20cc86530febc1d93f37f3701c99d7a941d0378a3c2a7fc7d8efa9,03u_drake_box_masks,yes,
@@ -22,10 +22,10 @@ a7/a7_share_allsat.csv,110,8f6265dba75373c4c137c8a4ced0224ca33924aafe0dd36f41dbe
 a7/a7_share_twosat.csv,111,57636e81a19fcbb9f351859a17b5d9e60a772b3f3d9d26c10bb924c8cf33cc69,02m_wake_localisation,yes,
 a7/a7_tests_allsat.csv,4449,21b118de21e39e9b4f6a72166ffd865ebc3baf169e1179b9f1b970a3b316d40a,02m_wake_localisation,yes,
 a7/a7_tests_twosat.csv,4464,da8b45544a265b37bb72ee477e6d57118e22c765bae443689764954404421943,02m_wake_localisation,yes,
-base/bathymetry_so.nc,3725008,97b2f83a93e886387a11ccf7518c5e31c4464ad4b61b0fa5eccf4210663b3263,00c_prepare_bathymetry,yes (GEBCO),"Fig. 2, Fig. 3, Fig. 4, Fig. S3, Fig. S6, Fig. S7"
-base/clim_allsat.nc,8315867,ddbe0006415eb0c6677532fcf665099b458a226f8c73e032b8c6753b5484d34d,01d_climatology,yes (monthly files),"Fig. 2, Fig. 3, Fig. 4, Fig. S3, Fig. S7"
+base/bathymetry_so.nc,3725008,97b2f83a93e886387a11ccf7518c5e31c4464ad4b61b0fa5eccf4210663b3263,00c_prepare_bathymetry,yes (GEBCO),"Fig. 2, Fig. 3, Fig. 4, Fig. S2, Fig. S6"
+base/clim_allsat.nc,8315867,ddbe0006415eb0c6677532fcf665099b458a226f8c73e032b8c6753b5484d34d,01d_climatology,yes (monthly files),"Fig. 2, Fig. 3, Fig. 4, Fig. S2, Fig. S6"
 base/mean_adt.nc,5552575,5ac7d9c2e6d3854e732eebff8698dfb576217dd6cb3d1e982079b60d4219327e,01a_preprocessing,yes,Fig. 1
-base/sea_ice_mask.nc,712525,7bf09b52b1d2ee58e9b59f29fcb3fd36e5c3d2e94fc44fa9d6bc6ef2b2694b52,01a_preprocessing,yes,"Fig. 1, Fig. 3, Fig. 4, Fig. S3, Fig. S6"
+base/sea_ice_mask.nc,712525,7bf09b52b1d2ee58e9b59f29fcb3fd36e5c3d2e94fc44fa9d6bc6ef2b2694b52,01a_preprocessing,yes,"Fig. 1, Fig. 3, Fig. 4, Fig. S2"
 c04/c04_log.txt,3727,c9e48e2dcb9abdfabc2a0fd647acca7902de8a4c72e0e89af0f235f9ca6e97a3,03w_adt_bin_drift,no (dk24 npz),
 c04/c04_results.csv,9507,77bcaf44660fbe9a25460e427b896bf1bcef640f38927acb69c0aaae70a6b2cd,03w_adt_bin_drift,no (dk24 npz),Fig. S1
 c04/c04_var0.csv,3010,62fa346acfae9a63ad441d89c6e0397df7fc2ece2058b4da852189891444ca0e,03w_adt_bin_drift,no (dk24 npz),
@@ -37,9 +37,9 @@ d1/d1b_summary.csv,709,28996f3910d3810872e344cb0cf0764a94da0c2c4ce77789415498dc1
 d1/d1b_track.csv,5323,f5de4ab2f469b87b223c8c643d222baa9f716e8828aa8eea7bd6adcc04af011a,03a_gould_track,yes (+GV23),Fig. 2
 d1/d1b_trends.csv,761,0a6c43b8b12521755f0ac1104f2dc027a1b41caffbfd4b649adcbf8c47b731a2,03a_gould_track,yes (+GV23),
 drake/dk10/dk10_hp_density_p2.npz,182378,5d5a81f2a100ed51ee83bb738e2990f539a3614e3beb77f577ff874ef6133665,03o_halfpower_density_drake,yes,Fig. 2
-drake/dk12/dk12_band_annual_allsat.csv,86753,a2ee4fa8b77c1fc8b97cf446765fe9ed3a8797d146e6303acbc91cc6f12df721,02i_band_lonbins,yes,Fig. S2
-drake/dk12/dk12_band_series_allsat.npz,434444,de7d8a8f4d00d448226b4de473fd42e0c38ecb0075450bbd608eb0a14c766996,02i_band_lonbins,yes,"Fig. 3, Fig. 4, Fig. S3, Fig. S7"
-drake/dk12/dk12_band_trends_allsat.csv,35591,57ffdca10031b812995306306d1eddd2ab392b8dac0c6253ddcffc74f6b91f87,02i_band_lonbins,yes,"Fig. 3, Fig. S3"
+drake/dk12/dk12_band_annual_allsat.csv,86753,a2ee4fa8b77c1fc8b97cf446765fe9ed3a8797d146e6303acbc91cc6f12df721,02i_band_lonbins,yes,
+drake/dk12/dk12_band_series_allsat.npz,434444,de7d8a8f4d00d448226b4de473fd42e0c38ecb0075450bbd608eb0a14c766996,02i_band_lonbins,yes,"Fig. 3, Fig. 4, Fig. S2, Fig. S6"
+drake/dk12/dk12_band_trends_allsat.csv,35591,57ffdca10031b812995306306d1eddd2ab392b8dac0c6253ddcffc74f6b91f87,02i_band_lonbins,yes,Fig. 3
 drake/dk14/dk14_hp_density_circ.npz,514370,c986c13cedeb17ba419f3f31a1363dfb7ef758671ed517e898bab9c18acfc5e2,02h_halfpower_density,yes,Fig. 3
 drake/dk24/dk24_section_fields_allsat.npz,1125313,9043b1ec09c187a7b671b2211f551666dffc47fcad254a67054f0cd9d2dbf293,03d_section_streamwise,yes,Fig. S1
 drake/dk24/dk24_stream_series.csv,265947,3509cd72260be5230f197ca9684631fc72aa87389d80c8ad8827b1b2deeeeefc,03d_section_streamwise,yes,
@@ -90,13 +90,13 @@ f4m/f4m_results.csv,1410,b67a4587cce54dbf656c42779bf150fca4edf9ab9af4b396b74ea35
 f4m/f4m_series.npz,16504,80e20cbad61b673fc6beeca0af801e9f49357c1914463943f5dd40b5e5a001c1,04e_slope_monthly,yes (Argo),
 fig1/clim_profile_147.9.npy,2048,aa3a9dacc48951b8b8afe20b83598f4a84eb50eccaa6412cc87a99d2e0b15094,figures/fig1_halfpower_method (cache),yes,Fig. 1
 fig1/monthly_allsat_2001_01_uv.nc,4363107,bc40bca0a18f595e3dae0e9587ca6a58f66c43691ebcf8f02ca8413ce3df86fa,"00a_extract_monthly (copy of one monthly file: u, v)",yes,Fig. 1
-m1/m1_previous_studies.csv,17071,b29da1bf74fa0475a7eeda2bd3d787e92ec5a3ac4b94c78442930cd7879d0c2a,05k_previous_studies,no,Fig. S4
+m1/m1_previous_studies.csv,17071,b29da1bf74fa0475a7eeda2bd3d787e92ec5a3ac4b94c78442930cd7879d0c2a,05k_previous_studies,no,Fig. S3
 m1/m1_series_allsat.csv,69747,f0edb66f99878869ec0eb7fc564882d63c8bfe052868e792e74889c896c85468,02l_earlier_studies,yes,
 m1/m1_series_twosat.csv,69762,79ad17c73008aa80be6103b79b5e48fe11f64e3297433de3a6f200d6bffebec7,02l_earlier_studies,yes,
 m1/m1_trends.csv,20612,604f3f948b4bb1ea16e18749f79c3cbaf3d2cc80aafa453107274f514520f96d,02l_earlier_studies,yes,
 m1/m1_zhang_pacific_62-40S_allsat.csv,9937,b98109810cea164ffb0659e985484afcd60108d83d04094c2bab2c7be2264f26,05k_previous_studies --zhang-series,yes (monthly files),
 m2/m2_trends.csv,864,93383d2580cf6399caeed87064bcf84e20eecde428802079a82ee5821ff2c28c,m2_mm21_procedure (working repository; not part of this version),yes,
-p4/p4_09_relthr_trends.csv,4011,5076d5c0129459563a01f9d7c2872f3b5a3e9064c218ebb5d8acdd9ca0146349,06_product4/p4_08_relthr_tracks + p4_09_relthr_trends,yes (Product 4 monthly files),Fig. S3
+p4/p4_09_relthr_trends.csv,4011,5076d5c0129459563a01f9d7c2872f3b5a3e9064c218ebb5d8acdd9ca0146349,06_product4/p4_08_relthr_tracks + p4_09_relthr_trends,yes (Product 4 monthly files),
 p4/p4_09_validation.csv,4129,7fbc1489395d57003216766aa57e1a3546dfef06da011e350cab3e35a536de41,06_product4/p4_08_relthr_tracks + p4_09_relthr_trends,yes (Product 4 monthly files),
 p4/p4_band_periods.csv,2620,25e97e9ff521e47d06ed9bef8e9c1d9bfdb0ee77dfcea5cee3a03f7e01218a2e,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
 p4/p4_band_series.csv,51563,0b314c0b533a8c02e7c11ac721e1e802dac12a41e4732ae30fd4f3e0e090a2e2,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
@@ -105,18 +105,18 @@ p4/p4_band_validation.csv,475,631ad9e7ff1dfa7295b8583afdfcbb26923d84a00b572457c5
 p4/p4_bins_annual.csv,86792,0b70cd896f5792e96da0f3c7d940ff375b4f89bb43ef7148edeee2c72193275a,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
 p4/p4_bins_annual_p4adt.csv,86739,a1b19dd4bf2b8965702fc24e2171891d5d299282417132fb3fc979e907570709,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
 p4/p4_bins_p1check.csv,543,0ec17e40a8288282a6bcdca61d82e4a8391c4fae8e05d6390e1a0f676f594874,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
-p4/p4_bins_trends.csv,42517,b8802956c12102c5b15f6c279b078f1a105705e362b50bd9cbefeda6987b753e,06_product4/p4_01-p4_04,yes (Product 4 monthly files),Fig. S3
+p4/p4_bins_trends.csv,42517,b8802956c12102c5b15f6c279b078f1a105705e362b50bd9cbefeda6987b753e,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
 p4/p4_bins_trends_p4adt.csv,42588,6c375ea1269895b498365086ce61fb9438e372039d01575b47f7028366bb8e19,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
 p4/p4_checks.csv,1094,8c8b8afb20c234b894ed8ebe711f552708b8f92254247645b20da527d50e0205,06_product4/p4_07_summary,no,
 p4/p4_drake_domains.csv,446,73e438870c9f0af6b5de31557a3b17b6cf154160f7580e8173fc8356736bdf44,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
 p4/p4_drake_domains_p4adt.csv,448,8ad1b5529039ee8351eef4a9433fe34d1b7e4e1eef05c295d5266fef87666e5e,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
-p4/p4_eke_trend_map.nc,1865940,9d550cca568f06ce09e49ef9976ec0a53d97c3369b5b8698af86f1bfe50bddf6,06_product4/p4_01-p4_04,yes (Product 4 monthly files),Fig. S3
+p4/p4_eke_trend_map.nc,1865940,9d550cca568f06ce09e49ef9976ec0a53d97c3369b5b8698af86f1bfe50bddf6,06_product4/p4_01-p4_04,yes (Product 4 monthly files),Fig. S2
 p4/p4_exponents.csv,2991,d07542af9ddbfd6fda284b478ab80412c6e39ba1da53b9721450b0886ba9cb5c,06_product4/p4_06_exponents,no,
 p4/p4_exponents_check.csv,1083,8b932ce8debd735dfbba0b40a046ab61479d78f3e6484581085c0f737720781e,06_product4/p4_06_exponents,no,
-p4/p4_lagcorr.csv,25017,ede02ab8fdb3eecb2acafee99ce0f09aefad2392ca63e813794159e20554a6e5,06_product4/p4_05_lagcorr,no,Fig. S3
+p4/p4_lagcorr.csv,25017,ede02ab8fdb3eecb2acafee99ce0f09aefad2392ca63e813794159e20554a6e5,06_product4/p4_05_lagcorr,no,Fig. S7
 p4/p4_lagcorr_check.csv,477,7b71d0f756dad50335f5f5eb729193e7927dd69e164227b0267c82985156db6b,06_product4/p4_05_lagcorr,no,
-p4/p4_lagcorr_summary.csv,1784,a4da0eceef558f1f8447778a68e19738e1b3ed095e340967c35907e7c76e0696,06_product4/p4_05_lagcorr,no,Fig. S3
-p4/p4_summary.csv,19436,f8190da2302014fe019757a771bbd6e76ac779f9cd1b505b85690055fa672ee3,06_product4/p4_07_summary,no,Fig. S3
+p4/p4_lagcorr_summary.csv,1784,a4da0eceef558f1f8447778a68e19738e1b3ed095e340967c35907e7c76e0696,06_product4/p4_05_lagcorr,no,Fig. S7
+p4/p4_summary.csv,19436,f8190da2302014fe019757a771bbd6e76ac779f9cd1b505b85690055fa672ee3,06_product4/p4_07_summary,no,Fig. S2
 p4/p4_wind_series.csv,28433,9d8c9e60e07cbe2a7174f35f64953794b0df72e1f4536b352960c8d9d834653e,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
 p4/p4_wind_series_p1check.csv,28633,7f84b0d5c035afd15c439af2bb84c9a4ece1e44235c3ae4469049186f51f67d2,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
 p4/p4_wind_series_p4band.csv,28669,156a3beaf8ce164e1e53084d890ea74974ba3b0f05b70b78f0c5a17a7fc48983,06_product4/p4_01-p4_04,yes (Product 4 monthly files),
@@ -124,9 +124,9 @@ retest/retest_A2.csv,26801,ee8f01d66f46e4bc8bd9ad02684116d5ee4a243194db0a5988212
 retest/retest_A5.csv,80907,31b513876998ee501656200da3be233fb81acc5efa7746fd88d99cd2c9b86be2,05a_retest,no (saved series),
 retest/retest_A7.csv,22946,e954f249342f781e7c33a24a9a9d0339672e5ebcf32fbcae8303fa11785eb58f,05a_retest,no (saved series),
 retest/retest_CONTRAST.csv,4892,aecd767173db32683f18868577a8f4106c8a80e52fe8a8fb4cf2a892bc018773,05a_retest,no (saved series),
-retest/retest_summary.csv,138460,61b7501000b221bc88fff4f4d935f5597b791510383d2ef5bc3945f051b740c2,05b_retest_summary,no,"Fig. 3, Fig. S3, Fig. S5"
-s6/s6_occurrence_relthr.json,3325,f861c8708739a4f2dda05f4fcd312523c5610fcc1bcfa31f4127d34c53a31f3a,02q_pathway_occurrence,"no (x7 points, not distributed)",Fig. S6
-s6/s6_occurrence_relthr.npz,250202,f374293248c52e010d2fa69b084006718eb95cad8c87b896e00439c14abf4d8d,02q_pathway_occurrence,"no (x7 points, not distributed)",Fig. S6
+retest/retest_summary.csv,138460,61b7501000b221bc88fff4f4d935f5597b791510383d2ef5bc3945f051b740c2,05b_retest_summary,no,"Fig. 3, Fig. S2, Fig. S4"
+s6/s6_occurrence_relthr.json,3325,f861c8708739a4f2dda05f4fcd312523c5610fcc1bcfa31f4127d34c53a31f3a,02q_pathway_occurrence,"no (x7 points, not distributed)",
+s6/s6_occurrence_relthr.npz,250202,f374293248c52e010d2fa69b084006718eb95cad8c87b896e00439c14abf4d8d,02q_pathway_occurrence,"no (x7 points, not distributed)",
 stats/size_bc/ann15.log,139,a556434b3388b5b581117fbeb3f6c2d0693db2d6902c26daea27e7e091856b2d,05g_size_bc / 05f_size_annual,no (synthetic),
 stats/size_bc/ann25.log,141,11bacde438d4fbbbe7a796518293b8d54cbb879f600e14d84f5c7928fbca4c66,05g_size_bc / 05f_size_annual,no (synthetic),
 stats/size_bc/ord12_z_ar1_0.8.log,250,f9556fff91090e9bef76069e29f4237d9232494f081659f8ba289da96171bc2e,05g_size_bc / 05f_size_annual,no (synthetic),
@@ -141,9 +141,9 @@ stats/size_bc/z_real_Drake_EKE.log,556,6c3cec2341a6707c125ff960ba8201fb029d7e7b5
 stats/size_phi0.8.npy,3728,6d2ee6f4bc6a94e9cfaa8a72fb184a45d18ddc8b9ee8133051ccb3179c72a6d6,05e_size_monthly,no (synthetic),
 stats/size_phi0.95.npy,3728,f0ce84a6c1ca3a81de0e92e99f5ee421e095d1d1de6184b2bc0e5d262453e224,05e_size_monthly,no (synthetic),
 stats/size_summary.csv,639,6daa9c0658afd32ce4c5665493dc374d4a763dd0047f5a94003dd5bd4847e0de,05h_size_table,no,
-x1/x1_band_adt.npy,2528,db690b2f00d422b8c922082ca99ec39051fa14044528b54c4f814572287b445c,02j_contour_vs_energy,yes,Fig. S6
+x1/x1_band_adt.npy,2528,db690b2f00d422b8c922082ca99ec39051fa14044528b54c4f814572287b445c,02j_contour_vs_energy,yes,Fig. S5
 x1/x1_band_adt_trend.csv,127,51a2652726cd808303f6463d8a535dcee27340625278dee8a97a6f5f9a03e6d3,02k_contour_vs_energy_stats,no,
-x1/x1_bathy_split.csv,464,ea97a2a788be30436c32f22f12859c22984faf51a9d8b37133e5802bc44adafb,02k_contour_vs_energy_stats,no,Fig. S5
+x1/x1_bathy_split.csv,464,ea97a2a788be30436c32f22f12859c22984faf51a9d8b37133e5802bc44adafb,02k_contour_vs_energy_stats,no,
 x1/x1_circumpolar_trends.csv,329,e0c54d63ffdb494451dcdd623273298df68aa36d986fdf9ac200b093610b95ce,02k_contour_vs_energy_stats,no,
 x1/x1_drake_implied_shift.csv,235,d69aa76821e523933a45e1d12ec41e6e32af6804d328ac1f8275a2e971b45441,03t_contour_vs_energy_drake,yes,
 x1/x1_drake_period_shift.json,423,72e90cb05a5c7f521ee973eba29dc1d35521cd59fcde74363f96966d210fe3e3,03t_contour_vs_energy_drake,yes,Fig. 2
@@ -157,7 +157,7 @@ x10/x10_coverage.csv,104,2d99a99253fc9bf204fffd72b03982f508e83a24bfc76f321183b30
 x10/x10_intervals.csv,552,1f4bcc992a99d0dffc0656d08b5ef9fb1d622a22b8808d09629b7cc6860364ee,04j_exponent_intervals,no (f4e series),Fig. 4
 x10/x10_log.txt,528,e82675f4e992be320b57c3ba03aaa75eb1370c67693e86de01583f4b1c2dcca3,04j_exponent_intervals,no (f4e series),
 x11/marshall_sam_monthly_1997_2025.csv,4398,77e55d2bed4dadcc348283d0474773798a9dc8fc58264aac4162ce42f0e463ec,"Marshall (2003) SAM index, British Antarctic Survey (transcribed 9 Nov 2026)",external,
-x11/x11_lag_corr.csv,35613,81e0c653d2eff8b1efbf89d754cf8301738daae18324b70a8e878a56881e8a40,05l_sam_lag,no (m1 series),Fig. S4
+x11/x11_lag_corr.csv,35613,81e0c653d2eff8b1efbf89d754cf8301738daae18324b70a8e878a56881e8a40,05l_sam_lag,no (m1 series),
 x11/x11_log.txt,1281,2ebc365e71ce8624192e88e1b099a06c93e7a97064e762dfa2e345ac96fc724c,05l_sam_lag,no (m1 series),
 x11/x11_summary.csv,2471,32a1f9dfd416f6b78f0fee1da3175085c3e92372e619551c2a797b1493b56fb4,05l_sam_lag,no (m1 series),
 x12/x12_lagcorr.csv,7351,12385464e0f7ac579c7eeb5451c4b4d324f59f61381f41a69647b67635d392f9,04k_lag_correlation,no (f4e series),Fig. 4
@@ -178,15 +178,15 @@ x3/x3_null_circ_P1.npy,16128,aea2f6f1cbf78a8ba12f576bf70f623a3d136d9bf0b3d1de148
 x3/x3_null_circ_P4.npy,16128,06b3e73b2f2b07dc84de199d19e13abf6a8b6eddaf4fd4e6880a3dea2f7b2f0a,review of 5 Nov 2026 (occurrence overlap; read by 02q for its checks),yes,
 x3/x3_null_drake.npy,16128,59645e6930037fe23cb004acd99778ab6300fbc8ad060bdd88495013bf0ef78d,review of 5 Nov 2026 (occurrence overlap; read by 02q for its checks),yes,
 x3/x3_overlap_2018split.json,1087,24d0ba91cf8920ddffa23ded564ce3af50d8cacc67b575a90524be073938a603,review of 5 Nov 2026 (occurrence overlap; read by 02q for its checks),yes,
-x6/x6_relthr_bins.csv,37928,0a13005753b2c4b711ecc4db8ec39433de39cd1f7c673ee43b9fc8fb39fa27b4,02o_pathway_bins,no (x6 tracks),Fig. S7
+x6/x6_relthr_bins.csv,37928,0a13005753b2c4b711ecc4db8ec39433de39cd1f7c673ee43b9fc8fb39fa27b4,02o_pathway_bins,no (x6 tracks),Fig. S6
 x6/x6_relthr_circumpolar.csv,248,0841d5f8633a3014e8dab3533fdc02fe9ffceb1c895b7ddd317ac1f9ac78392b,02o_pathway_bins,no (x6 tracks),
 x6/x6_relthr_tracks.npz,10836780,490ec3c50653e46f1559784480b3a0fe89fc323e87858179b631c87bb672763a,02n_pathway_tracks,yes,Fig. 1
 x7/x7_composite_annual_circ.npz,45520,3e800677d032647c92f1d742e1115caed12d51c6b36cd5220dba860b9d010a40,02p_pathway_products,yes,Fig. 3
 x7/x7_composite_annual_drake.npz,20694,1e2b1d85485749107c4f48e1d2872176f14c66f416f11230e9ea3edf20b62339,02p_pathway_products,yes,Fig. 2
-x7/x7_implied_shift.csv,307,99f76e64e3b167a299a393ebba941c309ccb34fb456e96176e92240f59238a8f,02p_pathway_products,yes,Fig. S6
+x7/x7_implied_shift.csv,307,99f76e64e3b167a299a393ebba941c309ccb34fb456e96176e92240f59238a8f,02p_pathway_products,yes,Fig. S5
 x7/x7_period_shifts.json,735,ecf50608f8d28f6ffe68514767b70e5552c9a9dba281247167af369eb6a571b4,02p_pathway_products,yes,
-x7/x7_tracks.npz,5256193,9b9389a34c0d58902a484abec564aa8cb4ccb7965b294348ba38e9b2538346d3,02p_pathway_products,yes,"Fig. 2, Fig. 3, Fig. S6"
-x7/x7_trends.csv,1108,61b41d5c977cad2e2c40d39156837443c32c25e4d4a55f13904ebf5f110e2a4c,02p_pathway_products,yes,"Fig. 2, Fig. 3, Fig. S3, Fig. S5, Fig. S6"
+x7/x7_tracks.npz,5256193,9b9389a34c0d58902a484abec564aa8cb4ccb7965b294348ba38e9b2538346d3,02p_pathway_products,yes,"Fig. 2, Fig. 3, Fig. S5"
+x7/x7_trends.csv,1108,61b41d5c977cad2e2c40d39156837443c32c25e4d4a55f13904ebf5f110e2a4c,02p_pathway_products,yes,"Fig. 2, Fig. 3, Fig. S4, Fig. S5"
 x9/x9_coverage.csv,274,71c0730a3ded300b2f9418fec91bfa0ac6108fa97105fcf63766dc0a99917616,04i_wind_exponents,no (f4e series),
 x9/x9_log.txt,1236,17abeb903031efacbef1847e532b64c6b19b7df8ac20c472b7ec1227014147b9,04i_wind_exponents,no (f4e series),
 x9/x9_sensitivity_log.csv,1322,23333f6ae35d3e9d52398655d96933cccb53782b6e1e86b665effb4fd78e421a,04i_wind_exponents,no (f4e series),Fig. 4

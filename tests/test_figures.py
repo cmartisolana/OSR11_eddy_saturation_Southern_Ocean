@@ -8,8 +8,8 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 MAIN = ["fig1_halfpower_method", "fig2_drake", "fig3_circumpolar", "fig4_wind_slope"]
-SI = ["figS1_drake_section", "figS2_timing", "figS3_products", "figS4_previous_studies", "figS5_pathway_robustness",
-      "figS6_occurrence_adt", "figS7_position_longitude"]
+SI = ["figS1_drake_section", "figS2_products", "figS3_previous_studies", "figS4_threshold_sensitivity", "figS5_pathway_height",
+      "figS6_position_longitude", "figS7_lag_products"]
 
 
 @pytest.mark.parametrize("name", MAIN + SI)

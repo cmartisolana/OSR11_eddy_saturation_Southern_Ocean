@@ -82,7 +82,7 @@ windargo:         # needs 02i (dk12) for 04b
 	$(PY) $(S)/04_wind_argo/04l_cell_series.py
 	$(PY) $(S)/04_wind_argo/04m_buffer_width.py
 
-product4:         # two-satellite product (Fig. S3); after circumpolar and windargo
+product4:         # two-satellite product (Figs. S2, S7); after circumpolar and windargo
 	$(PY) $(S)/06_product4/p4_01_band_series.py
 	$(PY) $(S)/06_product4/p4_02_lonbins.py
 	$(PY) $(S)/06_product4/p4_03_trend_map.py
@@ -119,12 +119,12 @@ figures:
 	$(PY) figures/fig3_circumpolar.py $(FIGOUT)
 	$(PY) figures/fig4_wind_slope.py $(FIGOUT)
 	$(PY) figures/figS1_drake_section.py outputs $(FIGOUT)
-	$(PY) figures/figS2_timing.py outputs $(FIGOUT)
-	$(PY) figures/figS3_products.py outputs $(FIGOUT)
-	$(PY) figures/figS4_previous_studies.py outputs $(FIGOUT)
-	$(PY) figures/figS5_pathway_robustness.py outputs $(FIGOUT)
-	$(PY) figures/figS6_occurrence_adt.py outputs $(FIGOUT)
-	$(PY) figures/figS7_position_longitude.py outputs $(FIGOUT)
+	$(PY) figures/figS2_products.py outputs $(FIGOUT)
+	$(PY) figures/figS3_previous_studies.py outputs $(FIGOUT)
+	$(PY) figures/figS4_threshold_sensitivity.py outputs $(FIGOUT)
+	$(PY) figures/figS5_pathway_height.py outputs $(FIGOUT)
+	$(PY) figures/figS6_position_longitude.py outputs $(FIGOUT)
+	$(PY) figures/figS7_lag_products.py outputs $(FIGOUT)
 	$(PY) scripts/compare_figures.py $(FIGOUT)/png rendered/png
 
 # ---- notebooks: execute in place from outputs/ ----

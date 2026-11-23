@@ -63,10 +63,10 @@ D = 57.0
 ax = S.axmm(fig, 9, H1 - 66.0, D, D, projection=ccrs.SouthPolarStereo())
 S.polar(ax, ccrs, cfeature, keys=False)
 LON, LAT = np.meshgrid(lon, lat)
-imk = ax.pcolormesh(LON, LAT, np.where(ice, np.nan, fld * 1e4), transform=PC, cmap="Greys", vmin=0, vmax=1500, shading="auto",
+imk = ax.pcolormesh(LON, LAT, np.where(ice, np.nan, fld * 1e4), transform=PC, cmap="Oranges", vmin=0, vmax=1500, shading="auto",
                     rasterized=True, zorder=0)
 S.add_ice(ax, ccrs, lon, lat, ice)
-ax.scatter(lon[jj[inacc]], lhp[inacc], s=0.6, c=C["pos"], lw=0, transform=PC, zorder=5)
+ax.scatter(lon[jj[inacc]], lhp[inacc], s=0.9, c=C["pos"], lw=0, transform=PC, zorder=5)
 ax.plot(lon[JEX], ex[FI["lat_hp"]], "*", ms=7, color=C["obs"], mec="k", mew=0.5, transform=PC, zorder=7)
 S.letter(fig, 2, H1 - 3.5, "a", "Half-power points, January 2001")
 S.cbar(fig, imk, 13, H1 - 72.5, 48, "KE of the monthly-mean flow (cm$^2$ s$^{-2}$)", extend="max", ticks=[0, 500, 1000, 1500])

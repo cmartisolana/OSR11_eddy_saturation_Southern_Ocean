@@ -1,4 +1,4 @@
-"""Comparison with previous studies: SI Sect. S4 and Fig. S4 (SI v3, 3 Nov 2026).
+"""Comparison with previous studies: Supplement Sect. S3 and Fig. S3 (Fig. S4 of SI v3, 3 Nov 2026).
 
 For each earlier estimate, the trend of this study is recomputed for the region, period (overlap with our 2001-2025 record)
 and units of that estimate as closely as the shipped outputs allow, and also given for 2001-2025. Published values are typed
@@ -8,7 +8,7 @@ below with the page they come from (Hogg et al. 2015: values from the repository
 Ported from figures_final/scripts_SI_v3/tableS4_previous_studies.py (paths through osr11.paths; the Zhang et al. 2021
 Pacific-box series is split off as a raw-data step whose output is shipped).
 
-Purpose : Fig. S4 values (SI S4).
+Purpose : Fig. S3 values (Supplement S3; the Supplement shows a subset of the rows of this table).
 Inputs  : outputs/m1/m1_trends.csv, m1_series_{allsat,twosat}.csv   (02l_earlier_studies: Hogg boxes, ACC band, both products)
           outputs/m2/m2_trends.csv                                    (35-65 S EKE area integral processed as Martinez-Moreno
                                                                        et al. 2021; archived m2_mm21_procedure.py, see README)
@@ -17,7 +17,7 @@ Inputs  : outputs/m1/m1_trends.csv, m1_series_{allsat,twosat}.csv   (02l_earlier
                                                                        2-deg bins; n_pix as area weights)
           outputs/m1/m1_zhang_pacific_62-40S_allsat.csv              (monthly EKE of the Pacific box with the 62-40 S limits
                                                                        published by Zhang et al. 2021, p. 11; Product 1 only)
-Outputs : outputs/m1/m1_previous_studies.csv (read by figures/figS4_previous_studies.py)
+Outputs : outputs/m1/m1_previous_studies.csv (read by figures/figS3_previous_studies.py)
           with --zhang-series: outputs/m1/m1_zhang_pacific_62-40S_allsat.csv (NEEDS RAW DATA: $OSR11_DATA/monthly_allsat;
           the shipped file is the output of this step)
 Run     : python scripts/05_stats/05k_previous_studies.py --zhang-series   (raw data; reads the 300 monthly files twice, ~3 min)

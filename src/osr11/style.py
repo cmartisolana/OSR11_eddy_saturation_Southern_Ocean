@@ -164,11 +164,11 @@ def profile(ax, x, y, p, col, mk="o", ms=MS, lw=LW["profile"], z=3, ls="-"):
     ax.plot(x[~s], y[~s], mk, color=col, mfc="white", mec=col, ms=ms, mew=0.6, ls="none", zorder=z + 1)
 
 
-def trend_line(ax, x0, x1, xc, yc, slope, lo, hi, p, col, wedge=True, z=4):
+def trend_line(ax, x0, x1, xc, yc, slope, lo, hi, p, col, wedge=True, z=4, alpha=0.12):
     """Trend through (xc, yc) with its 95 % wedge (slope, lo, hi per unit x); solid if p < 0.05, dashed otherwise"""
     xx = np.linspace(x0, x1, 60)
     if wedge:
-        ax.fill_between(xx, yc + lo * (xx - xc), yc + hi * (xx - xc), color=col, alpha=0.12, lw=0, zorder=1)
+        ax.fill_between(xx, yc + lo * (xx - xc), yc + hi * (xx - xc), color=col, alpha=alpha, lw=0, zorder=1)
     ax.plot(xx, yc + slope * (xx - xc), color=col, lw=LW["trend"], ls="-" if sigp(p) else (0, (3, 1.6)), zorder=z)
 
 

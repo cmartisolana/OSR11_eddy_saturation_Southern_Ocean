@@ -1,4 +1,4 @@
-"""Supplement Fig. S7 (final layout, 10 Nov 2026): position of the energetic pathway by 2 deg longitude bin, Product 1, 2001-2025.
+"""Supplement Fig. S6: position of the energetic pathway by 2 deg longitude bin, Product 1, 2001-2025.
 
 Same data and numbers as figures_old/figS7_position_longitude.py; layout and presentation only: legend above the panel (no
 longer on the bathymetry); feature labels (PAR, DP, NSR, SWIR, KP, SEIR, MR; osr11.style.KEYS, as main-text Fig. 3d) and the
@@ -11,7 +11,7 @@ bin-mean half-power latitude (purple) and of the latitude of the fixed ADT conto
 calibrated test (Sect. S1.7), 95 % intervals as bars; filled: p < 0.05. Mean seafloor depth between the fronts below (dark
 fill; outputs/base/bathymetry_so.nc and clim_allsat.nc, band between the SAF and PF levels of outputs/drake/dk12/
 dk12_band_series_allsat.npz), as main-text Fig. 3d. Light grey: longitude window of main-text Fig. 2 (86-40 W).
-Usage: python figures/figS7_position_longitude.py [outputs dir] [figure dir]   (defaults: $OSR11_OUTPUTS, rendered/)
+Usage: python figures/figS6_position_longitude.py [outputs dir] [figure dir]   (defaults: $OSR11_OUTPUTS, rendered/)
 """
 import _sifig as F
 import numpy as np, pandas as pd, xarray as xr
@@ -62,10 +62,10 @@ fig.legend(handles=[Line2D([], [], color=C["pos"], marker="o", ms=2.6, lw=0.6, l
                     Line2D([], [], color="#555555", marker="o", mfc="white", ms=2.6, lw=0, label="open: p ≥ 0.05"),
                     Line2D([], [], color="#555555", marker="^", ms=2.6, mew=0, lw=0, label="interval beyond the axis")],
            loc="lower left", bbox_to_anchor=(AX / S.W2, (AY + AH + 6.5) / H), ncol=4, handlelength=1.6, columnspacing=1.6, borderaxespad=0)
-F.check(fig); S.save(fig, FIGD, "FigureS7"); plt.close(fig)
+F.check(fig); S.save(fig, FIGD, "FigureS6"); plt.close(fig)
 _q = X5.dropna(subset=["ke_slope"])
-print(f"S7: half-power trend: median {_q.ke_slope.median():+.1f} km/dec, significant {int((_q.ke_p < 0.05).sum())} of {len(_q)} ({int(((_q.ke_p < 0.05) & (_q.ke_slope > 0)).sum())} north); "
+print(f"S6: half-power trend: median {_q.ke_slope.median():+.1f} km/dec, significant {int((_q.ke_p < 0.05).sum())} of {len(_q)} ({int(((_q.ke_p < 0.05) & (_q.ke_slope > 0)).sum())} north); "
       f"contour: median {X5.contour_slope.median():+.1f}, significant {int((X5.contour_p < 0.05).sum())} of {int(X5.contour_slope.notna().sum())}, south {int(((X5.contour_p < 0.05) & (X5.contour_slope < 0)).sum())}")
-print(f"S7: intervals reaching beyond {YL[0]:.0f}..{YL[1]:.0f} km per decade (ends marked): half-power {ncl['ke'][0]} ends of {ncl['ke'][1]} bins, "
+print(f"S6: intervals reaching beyond {YL[0]:.0f}..{YL[1]:.0f} km per decade (ends marked): half-power {ncl['ke'][0]} ends of {ncl['ke'][1]} bins, "
       f"contour {ncl['contour'][0]} ends of {ncl['contour'][1]} bins; bin values range half-power {_q.ke_slope.min():+.1f}..{_q.ke_slope.max():+.1f}, "
       f"contour {X5.contour_slope.min():+.1f}..{X5.contour_slope.max():+.1f}")
